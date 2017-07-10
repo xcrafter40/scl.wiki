@@ -1,6 +1,7 @@
 # scl
 Syntax like Forth, programmed in Python!
 
+
 Welcome to the SCL wiki!
 
 If you are a beginner, [[Click here|Where to start]]
