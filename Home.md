@@ -1,4 +1,4 @@
-# scl
+# SCL Wiki
 Syntax like Forth, programmed in Python!
 
 
