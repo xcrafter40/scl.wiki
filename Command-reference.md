@@ -1,13 +1,13 @@
-* (%)
-* (*)
-* (+)
-* (-)
-* (/)
+* [[(%)|Command math]]
+* [[(*)|Command math]]
+* [[(+)|Command math]]
+* [[(-)|Command math]]
+* [[(/)|Command math]]
 * [[==|Command if-equals]]
 * [[print|Command print(ln)]]
 * [[println|Command print(ln)]]
 * [[int|Command data converting]]
-* [[str|Command data converting]
+* [[str|Command data converting]]
 * [[over|Command over]]
 * [[read|Command read]]
 * [[noop|Command noop]]
